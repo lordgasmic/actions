@@ -5,6 +5,6 @@ description: actions
 runs:
   using: "composite"
   steps:
-    - name: Azure CLI script
+    - name: Derp
       shell: bash
       run: echo derp
