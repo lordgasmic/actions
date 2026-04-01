@@ -1,0 +1,10 @@
+name: "Derp"
+author: fz1grh
+description: actions
+
+runs:
+  using: "composite"
+  steps:
+    - name: Azure CLI script
+      shell: bash
+      run: echo derp
