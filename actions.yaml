@@ -1,0 +1,10 @@
+name: "root dir"
+author: fz1grh
+description: actions
+
+runs:
+  using: "composite"
+  steps:
+    - name: Root bash
+      shell: bash
+      run: echo root
